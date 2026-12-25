@@ -1,4 +1,3 @@
-![spk](https://github.com/pw-4/spk/blob/main/title.png)
 ## Welcome to the spk wiki!
 ## ここでは、spkの様々な情報を見ることが出来ます!    
 ### [Homeに戻る](https://github.com/pw-4/spk/wiki)  
