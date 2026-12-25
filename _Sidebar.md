@@ -1,5 +1,5 @@
 ## Welcome to the spk wiki!
-## ここでは、spkの様々な情報を見ることが出来ます!    
+### ここでは、spkの様々な情報を見ることが出来ます!    
 ### [Homeに戻る](https://github.com/pw-4/spk/wiki)  
 ### [ダウンロード - download](https://github.com/pw-4/spk/releases/)  
 #### [タスラ](https://tasura-tr.github.io/home)
