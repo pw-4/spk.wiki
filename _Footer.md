@@ -1,6 +1,6 @@
 <details>
 <summary>
-<i>そして、spkも楽しんできてくださいね!<i>
+<i>そして、spkも楽しんできてくださいね!</i>
 </summary>  
 
 <br>  
